@@ -1,0 +1,29 @@
+# Archivo de palabras y frases de odio personalizadas
+# Una palabra o frase por línea
+# Las líneas que comienzan con # son comentarios y serán ignoradas
+
+# Ejemplos de palabras ofensivas (personaliza según tus necesidades)
+# Insultos
+idiota
+estúpido
+imbécil
+gey
+estupido
+imbecil
+
+# Lenguaje de odio
+racista
+xenófobo
+homofóbico
+negro
+
+# Amenazas
+te voy a matar
+voy a acabar contigo
+
+# Discriminación
+discriminación racial
+odio por
+
+# Puedes agregar más términos según tus necesidades específicas
+# Nota: El sistema también usa IA para detectar odio contextual
